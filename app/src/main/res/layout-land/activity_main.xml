@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="#F4BB36">
+
+
+    <Button
+        android:id="@+id/podpowiedz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="On jest KOLOSEM"
+        android:textSize="20dp"
+        android:backgroundTint="#FF8000"
+        android:layout_marginTop="20dp"/>
+
+    <ImageView
+        android:id="@+id/obrazek"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        app:srcCompat="@drawable/bercik" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/lewak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Lewo"
+            android:backgroundTint="#289910"
+            android:layout_marginRight="50dp"/>
+
+        <Button
+            android:id="@+id/prawak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Prawo"
+            android:backgroundTint="#289910"
+            android:layout_marginLeft="50dp"/>
+    </LinearLayout>
+</LinearLayout>
